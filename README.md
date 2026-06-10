@@ -1,6 +1,8 @@
 # Service Requests App
 
-A simple full-stack app where authenticated users can create and manage service requests (cleaning, plumbing, electrical, etc.), update their status, attach a reference image, and filter/search their list.
+A simple full-stack app where authenticated users can create and manage service requests (cleaning, plumbing, electrical, etc.), update their status, attach a reference image, and filter/search their requests.
+
+**Repository:** [tejaswiacharii/SERVICE_HUB_EXPRESS](https://github.com/tejaswiacharii/SERVICE_HUB_EXPRESS)
 
 ## Tech Stack
 
